@@ -246,7 +246,7 @@ cd ~/
 # If you are using only (will not contribute changes),
 # then you could just clone Iceman's repository directly:
 # ... clone https://github.com/RfidResearchGroup/proxmark3.git
-git clone https://github.com/YourUsernameHere/proxmark3.git
+git clone https://github.com/RfidResearchGroup/proxmark3.git
 cd ~/proxmark3
 git remote add upstream https://github.com/RfidResearchGroup/proxmark3.git
 ```
